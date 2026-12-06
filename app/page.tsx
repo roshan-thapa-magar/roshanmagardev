@@ -207,7 +207,7 @@ export default function Page() {
             <div className="relative w-full max-w-xs md:max-w-sm lg:max-w-md aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl">
               <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent z-10 rounded-3xl" />
               <Image
-                src="/roshan.jpeg"
+                src="/ph.png"
                 alt="Roshan Thapa Magar"
                 fill
                 className="object-cover"

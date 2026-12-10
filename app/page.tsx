@@ -30,7 +30,7 @@ export default function Page() {
     },
     {
       title: "Backend",
-      skills: ["Node.js", "Python", "Django", "REST APIs", "GraphQL"],
+      skills: ["Node.js", "Python", "Django", "REST APIs"],
       icon: "⚙️"
     },
     {

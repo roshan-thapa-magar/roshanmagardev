@@ -22,11 +22,7 @@ const projects = [
     description:
       "Enjoy fresh coffee, organic foods, and a healthy lifestyle experience.",
     images: [
-      "/projects/cloudbykyirmu/1.png",
-      "/projects/cloudbykyirmu/2.png",
-      "/projects/cloudbykyirmu/3.png",
-      "/projects/cloudbykyirmu/4.png",
-      "/projects/cloudbykyirmu/5.png",
+      "/projects/cloudbykyirmu/cloud-by-kyirmu.jpg"
     ],
     language: "Next.js, TypeScript, Shadcn, Tailwind CSS, Node.js, MongoDB",
     live: "https://cloud-by-kyirmu.vercel.app",
@@ -39,6 +35,7 @@ const projects = [
     description:
       "A complete barber shop management platform for appointments, staff schedules, customer records, and billing.",
     images: [
+      "/projects/barber/barber-management.jpg",
       "/projects/barber/1.png",
       "/projects/barber/2.png",
       "/projects/barber/3.png",
@@ -64,8 +61,8 @@ const projects = [
     description:
       "A full-stack restaurant management app with real-time orders, billing, table management, and payment integration.",
     images: [
+      "/projects/restaurant/dinx.jpg",
       "/projects/restaurant/2.png",
-      "/projects/restaurant/1.png",
       "/projects/restaurant/3.png",
     ],
     language: "React.js, Tailwind CSS, Node.js, MongoDB",
@@ -74,6 +71,36 @@ const projects = [
     status: "live",
     launchDate: "2025-08-01",
   },
+
+{
+  name: "InfiniGrow Technologies",
+  description:
+    "A modern technology company website showcasing software development, AI-powered solutions, web applications, and digital transformation services.",
+  images: [
+    "/projects/infinigrow/infinigrow.png",
+  ],
+  language:
+    "Next.js, React.js, TypeScript, Tailwind CSS",
+  live: "https://infinigrow.vercel.app/",
+  source: "",
+  status: "live",
+},
+
+{
+  name: "Kali Devi Secondary School",
+  description:
+    "A modern school management and information website featuring academic programs, online admission information, school notices, events, student activities, gallery, and contact details.",
+  images: [
+    "/projects/kalidevi/kalidevi.png",
+  ],
+  language:
+    "Next.js, React.js, TypeScript, Tailwind CSS",
+  live: "https://kalidevisecondaryschool.vercel.app/",
+  source: "",
+  status: "live",
+},
+
+
 ]
 
 type Filter = "all" | "live" | "inprogress"
@@ -82,11 +109,10 @@ type Filter = "all" | "live" | "inprogress"
 function StatusBadge({ status }: { status: string }) {
   return (
     <span
-      className={`text-xs px-2 py-1 rounded-full ${
-        status === "live"
+      className={`text-xs px-2 py-1 rounded-full ${status === "live"
           ? "bg-green-100 text-green-700"
           : "bg-yellow-100 text-yellow-700"
-      }`}
+        }`}
     >
       {status === "live" ? "Live" : "In Progress"}
     </span>
@@ -199,11 +225,10 @@ function ImageModal({
               <div
                 key={i}
                 onClick={() => setCurrent(i)}
-                className={`relative w-16 h-12 rounded-md overflow-hidden cursor-pointer border-2 transition ${
-                  i === current
+                className={`relative w-16 h-12 rounded-md overflow-hidden cursor-pointer border-2 transition ${i === current
                     ? "border-white"
                     : "border-transparent opacity-50 hover:opacity-80"
-                }`}
+                  }`}
               >
                 <Image src={img} alt={`thumb-${i}`} fill className="object-cover" />
               </div>
